@@ -57,7 +57,7 @@ Once connected, the prompt changes and every command runs on the **remote** box,
 
 *Example: logging in over SSH (prompt changes to the remote machine)*
 
-![ssh login](images/ssh-login.png)
+![ssh login](ssh-login.png)
 
 ---
 
@@ -83,7 +83,7 @@ The key insight: **a plain `ls` lied to me by omission.** There was a hidden fol
 
 *Example: `ls` vs `ls -a` (the hidden folder only appears with `-a`)*
 
-![ls vs ls -a](images/ls-a.png)
+![ls vs ls -a](ls-a.png)
 
 `ls -lh` is also worth trying here. It adds permissions, owner, group, size and date, which sets up Task 5.
 
@@ -122,7 +122,7 @@ The terminal then displays the flag (press Enter once it appears).
 
 *Example: copying `note` into `Documents` (flag redacted)*
 
-![cp flag](images/cp-flag.png)
+![cp flag](cp-flag.png)
 
 ---
 
@@ -203,7 +203,7 @@ As `tryhackme` the file was off-limits. As `user2` it opens right up.
 
 *Example: denied as `tryhackme`, access granted after `su -l user2` (flag redacted)*
 
-![su user2](images/su-user2.png)
+![su user2](su-user2.png)
 
 ---
 
